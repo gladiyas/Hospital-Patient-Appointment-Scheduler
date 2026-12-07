@@ -1,6 +1,4 @@
 # Hospital-Patient-Appointment-Scheduler
-# Hospital Patient & Appointment Scheduler
-
 A modular Java 17+ console application for managing patient profiles, specialized doctor directories, and conflict-free medical appointment scheduling backed by `java.time` and NIO.2 CSV persistence.
 
 ---
